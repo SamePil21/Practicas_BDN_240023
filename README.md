@@ -67,14 +67,14 @@
 
 ## Tabla de Prácticas de la Materia
 
-| No. | Nombre | Descripción | Porcentaje | Estado |
-| :---: | :--- | :--- | :---: | :---: |
-| **1.** | Metodología de Evaluación de la Materia | Transcribir en libreta y comprender la metodología y formas de evaluación de la asignatura | 5 | Concluido |
-| **2.** | [Conexiones Remotas para Bases de Datos SQL](./Practica02) | Crear y administrar usuarios y privilegios para conexiones desde Internet o redes locales | 4 | Concluido |
-| **3.** | [Manipulación de Datos, Relaciones, Procedimientos, Funciones y Eventos en Conexiones Remotas](./Practica03) | Implementación y operación remota de una BD de E-Commerce con 25 tablas, 72 triggers, 25 vistas, 7 roles, simulación masiva y documentación técnica | 10 | Concluido |
-| **4.** | [Procesos de Simulación de Compra](./Practica04) | Simulación de 5 casos de prueba de compra en `db_test` (pagos, reclamación y reenvío, cancelación con reembolso parcial, punto de recolección y falta de inventario), 5 vistas, modelo EER, diccionario de datos y portal web | 10 | Concluido |
-| **5.** | [Congreso NEXT 2026 — Línea del Tiempo](./CongresoNEXT26) | Página web interactiva que documenta la línea del tiempo, actividades y evidencias del Congreso NEXT 2026 | - | Concluido |
-| **6.** | [Manual de Instalación en VPS](./Manual_VPS_Instalacion) | Guía técnica para la instalación y puesta en marcha de bases de datos en un servidor VPS | - | Concluido |
+| No. | Nombre | Descripción | Estado |
+| :---: | :--- | :--- | :---: |
+| **1.** | Metodología de Evaluación de la Materia | Transcribir en libreta y comprender la metodología y formas de evaluación de la asignatura | Concluido |
+| **2.** | [Conexiones Remotas para Bases de Datos SQL](./Practica02) | Crear y administrar usuarios y privilegios para conexiones desde Internet o redes locales | Concluido |
+| **3.** | [Manipulación de Datos, Relaciones, Procedimientos, Funciones y Eventos en Conexiones Remotas](./Practica03) | Implementación y operación remota de una BD de E-Commerce con 25 tablas, 72 triggers, 25 vistas, 7 roles, simulación masiva y documentación técnica | Concluido |
+| **4.** | [Procesos de Simulación de Compra](./Practica04) | Simulación de 5 casos de prueba de compra en `db_test` (pagos, reclamación y reenvío, cancelación con reembolso parcial, punto de recolección y falta de inventario), 5 vistas, modelo EER, diccionario de datos y portal web | Concluido |
+| **5.** | [Congreso NEXT 2026 — Línea del Tiempo](./CongresoNEXT26) | Página web interactiva que documenta la línea del tiempo, actividades y evidencias del Congreso NEXT 2026 | Concluido |
+| **6.** | [Manual de Instalación en VPS](./Manual_VPS_Instalacion) | Guía técnica para la instalación y puesta en marcha de bases de datos en un servidor VPS | Concluido |
 
 ---
 
