@@ -24,6 +24,33 @@
 
 ---
 
+## Acceso Directo a Carpetas
+
+<div align="center">
+
+[![CongresoNEXT26](https://img.shields.io/badge/CongresoNEXT26-0F766E?style=for-the-badge)](./CongresoNEXT26)
+[![Practica02](https://img.shields.io/badge/Practica02-0284C7?style=for-the-badge)](./Practica02)
+[![Practica03](https://img.shields.io/badge/Practica03-4F46E5?style=for-the-badge)](./Practica03)
+[![Practica04](https://img.shields.io/badge/Practica04-7C3AED?style=for-the-badge)](./Practica04)
+
+</div>
+
+---
+
+## Acceso Destacado: Congreso NEXT 2026
+
+> **Congreso NEXT 2026: Mi Ruta — Línea del Tiempo**  
+> Página web interactiva que documenta la participación, actividades, ponencias y aprendizajes obtenidos durante el Congreso NEXT 2026.
+
+<div align="center">
+
+[![Abrir Carpeta CongresoNEXT26](https://img.shields.io/badge/Ir_a_la_Carpeta_CongresoNEXT26-0F766E?style=for-the-badge)](./CongresoNEXT26)
+[![Linea del Tiempo CongresoNEXT26](https://img.shields.io/badge/Linea_del_Tiempo_Web-0284C7?style=for-the-badge)](https://samepil21.github.io/Practicas_BDN_240023/CongresoNEXT26/index.html)
+
+</div>
+
+---
+
 ## Acceso Destacado: Práctica 04
 
 > **Práctica 04: Procesos de Simulación de Compra**  
@@ -48,6 +75,7 @@
 | **2.** | [Conexiones Remotas para Bases de Datos SQL](./Practica02) | Crear y administrar usuarios y privilegios para conexiones desde Internet o redes locales | 4 | Concluido |
 | **3.** | [Manipulación de Datos, Relaciones, Procedimientos, Funciones y Eventos en Conexiones Remotas](./Practica03) | Implementación y operación remota de una BD de E-Commerce con 25 tablas, 72 triggers, 25 vistas, 7 roles, simulación masiva y documentación técnica | 10 | Concluido |
 | **4.** | [Procesos de Simulación de Compra](./Practica04) | Simulación de 5 casos de prueba de compra en `db_test` (pagos, reclamación y reenvío, cancelación con reembolso parcial, punto de recolección y falta de inventario), 5 vistas, modelo EER, diccionario de datos y portal web | 10 | Concluido |
+| **5.** | [Congreso NEXT 2026 — Línea del Tiempo](./CongresoNEXT26) | Página web interactiva que documenta la línea del tiempo, actividades y evidencias del Congreso NEXT 2026 | - | Concluido |
 
 ---
 
