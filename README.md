@@ -1,8 +1,8 @@
 <div align="center">
 
-# Congreso NEXT 2026 — Línea del Tiempo
+# Practicas_BDN_240023
 
-### Evidencia de Participación | Base de Datos en la Nube
+### Congreso NEXT 2026 — Línea del Tiempo
 **Ingeniería en Tecnologías de la Información e Innovación Digital**
 
 ![Asignatura](https://img.shields.io/badge/ASIGNATURA-BASE%20DE%20DATOS%20EN%20LA%20NUBE-1E3A8A?style=for-the-badge)
@@ -14,27 +14,17 @@
 
 ---
 
-## Datos Generales
-
-| Campo | Detalle |
-| :--- | :--- |
-| **Institución** | Universidad Tecnológica de Xicotepec de Juárez (UTXJ) |
-| **Programa Educativo** | Ingeniería en Tecnologías de la Información e Innovación Digital |
-| **Asignatura** | Base de Datos en la Nube |
-| **Docente** | M.T.I. Marco A. Ramírez Hernández |
-| **Alumno** | Carlos Samuel Vargas Diego |
-| **Matrícula** | `240023` |
-| **Periodo** | Septiembre – Diciembre 2026 |
-| **Rama** | `CongresoNEXT26` |
+**Institución:** Universidad Tecnológica de Xicotepec de Juárez (UTXJ)  
+**Asignatura:** Base de Datos en la Nube  
+**Docente:** M.T.I. Marco A. Ramírez Hernández  
+**Alumno:** Carlos Samuel Vargas Diego  
+**Matrícula:** 240023  
+**Periodo:** Septiembre - Diciembre 2026  
 
 ---
 
-## Descripción
+## Evidencia del Congreso
 
-Esta rama contiene la página web interactiva correspondiente a la línea del tiempo del **Congreso NEXT 2026**, elaborada como evidencia de participación y documentación de las actividades y aprendizajes obtenidos durante el evento.
-
----
-
-## Evidencia
-
-[CongresoNEXT26 — Línea del Tiempo](./CongresoNEXT26/index.html)
+| No. | Nombre | Descripción | Estado |
+| :---: | :--- | :--- | :---: |
+| 1. | [CongresoNEXT26 — Línea del Tiempo](./CongresoNEXT26/index.html) | Página web interactiva que documenta la línea del tiempo del Congreso NEXT 2026, integrando el registro de actividades, ponencias y aprendizajes obtenidos durante el evento. | Concluido |
